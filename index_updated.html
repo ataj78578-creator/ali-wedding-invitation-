@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#073b31">
+<title>Wedding Invitation | A Celebration of Love</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{--green:#073b31;--green2:#0b5142;--gold:#d9b66f;--ivory:#f8f1e4;--ink:#24352e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:'Cormorant Garamond',serif}
+.cover{min-height:100svh;background:radial-gradient(ellipse at center,#125344 0%,#073b31 58%,#03251f 100%);color:var(--ivory);display:grid;place-items:center;text-align:center;padding:28px;position:relative;overflow:hidden}
+.cover:before,.cover:after{content:"";position:absolute;inset:18px;border:1px solid rgba(217,182,111,.65);pointer-events:none}
+.cover:after{inset:27px;border:1px solid rgba(217,182,111,.25)}
+.corner{position:absolute;color:var(--gold);font-size:54px;opacity:.8}.tl{top:28px;left:30px}.tr{top:28px;right:30px;transform:scaleX(-1)}.bl{bottom:28px;left:30px;transform:scaleY(-1)}.br{bottom:28px;right:30px;transform:scale(-1)}
+.cover-inner{max-width:720px;position:relative;z-index:1;animation:rise 1.4s ease both}
+.kicker{letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-size:13px}
+h1{font:500 clamp(54px,10vw,100px)/.95 'Great Vibes',cursive;color:var(--gold);margin:28px 0 14px}
+.cover p{font-size:22px;letter-spacing:.08em;margin:12px 0}
+.ornament{color:var(--gold);font-size:27px;letter-spacing:.3em;margin:24px 0}
+button,.btn{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:13px 28px;font:600 13px 'Playfair Display',serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-block;transition:.25s}
+button:hover,.btn:hover{background:var(--gold);color:var(--green)}
+main{max-width:980px;margin:auto;padding:70px 22px}
+.panel{border:1px solid #d6bd8c;outline:1px solid rgba(214,189,140,.4);outline-offset:7px;padding:clamp(28px,6vw,64px);text-align:center;margin:10px auto 58px;background:rgba(255,255,255,.32);position:relative}
+.eyebrow{color:#99783d;text-transform:uppercase;letter-spacing:.25em;font:12px 'Playfair Display',serif}
+h2{font:500 clamp(34px,6vw,54px) 'Playfair Display',serif;color:var(--green);margin:14px 0}
+.script{font:48px 'Great Vibes',cursive;color:#a77d36;margin:8px}
+.copy{font-size:21px;line-height:1.55;max-width:650px;margin:18px auto}
+.names{font:500 clamp(42px,8vw,76px) 'Great Vibes',cursive;color:var(--green);line-height:1.15}
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.event{border:1px solid #d6bd8c;padding:26px 18px;background:#fffaf0}
+.event h3{font:500 28px 'Playfair Display',serif;color:var(--green);margin:8px 0}
+.event .date{font-size:20px;color:#9a773b}
+.event p{font-size:18px;line-height:1.4;margin:8px 0}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
+.countdown div{background:var(--green);color:var(--ivory);min-width:76px;padding:12px 8px}
+.countdown strong{display:block;font:28px 'Playfair Display',serif;color:var(--gold)}
+.countdown span{font:10px 'Playfair Display',serif;letter-spacing:.14em;text-transform:uppercase}
+footer{text-align:center;background:var(--green);color:var(--ivory);padding:38px 18px}
+footer .script{color:var(--gold)}
+.small{font-size:15px;color:#776b56}
+.fade{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.fade.show{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(max-width:520px){.corner{font-size:34px}.cover:before{inset:12px}.cover:after{inset:20px}.panel{padding:30px 18px}.copy{font-size:19px}}
+</style>
+</head>
+<body>
+<section class="cover" id="home">
+  <span class="corner tl">❧</span><span class="corner tr">❧</span><span class="corner bl">❧</span><span class="corner br">❧</span>
+  <div class="cover-inner">
+    <div class="kicker">Together with our families</div>
+    <div class="ornament">✦ ❧ ✦</div>
+    <p>WE REQUEST THE PLEASURE OF YOUR COMPANY</p>
+    <h1>Wedding Celebration</h1>
+    <p>of</p>
+    <div class="names" style="color:#f8f1e4">Mr Ali <span style="color:#d9b66f">&amp;</span> Daughter of Mr M. Asif</div>
+    <div class="ornament">❦</div>
+    <p>Join us as we begin our forever</p>
+    <button onclick="document.getElementById('invitation').scrollIntoView({behavior:'smooth'})">Open Invitation</button>
+  </div>
+</section>
+<main id="invitation">
+  <section class="panel fade">
+    <div class="eyebrow">Bismillah-ir-Rahman-ir-Raheem</div>
+    <div class="ornament">✧ ❦ ✧</div>
+    <div class="script">With joyful hearts</div>
+    <h2>You Are Invited</h2>
+    <p class="copy">With the blessings of our families, we warmly invite you to share in the joy of our wedding celebrations. Your presence and duas will make our day truly special.</p>
+    <div class="names">Mr Ali <span style="color:#b28a48">&amp;</span> Daughter of Mr M. Asif</div>
+    <p class="small">With the blessings of their families</p>
+  </section>
+  <section class="panel fade">
+    <div class="eyebrow">Save the date</div><h2>Our Wedding Events</h2>
+    <p class="copy">We would be delighted to celebrate these special moments with you.</p>
+    <div class="events">
+      <article class="event"><div class="eyebrow">The celebration of colour</div><h3>Mehndi</h3><div class="date">31 December 2026</div><p>Time: To be confirmed</p><p>Venue details will be shared separately</p></article>
+      <article class="event"><div class="eyebrow">The wedding day</div><h3>Barat</h3><div class="date">1 January 2027</div><p>Time: To be confirmed</p><p>Venue details will be shared separately</p></article>
+      <article class="event"><div class="eyebrow">A joyful reception</div><h3>Walima</h3><div class="date">3 January 2027</div><p>Time: To be confirmed</p><p><strong>Sanjog Marquee</strong></p><p>Rashid Pura, Akhri Mint Stop, near Nadia Ghee Mill, Lahore</p><p><a href="https://www.google.com/maps/search/?api=1&query=Sanjog+Marquee+Rashid+Pura+Lahore" target="_blank" rel="noopener" style="color:#99783d">Open Venue Map</a></p></article>
+    </div>
+  </section>
+  <section class="panel fade">
+    <div class="eyebrow">The countdown</div><h2>Counting Our Blessings</h2>
+    <p class="copy">Mehndi celebrations begin on 31 December 2026.</p>
+    <div class="countdown" id="countdown">
+      <div><strong>--</strong><span>Days</span></div><div><strong>--</strong><span>Hours</span></div><div><strong>--</strong><span>Minutes</span></div><div><strong>--</strong><span>Seconds</span></div>
+    </div>
+    
+  </section>
+  <section class="panel fade">
+    <div class="eyebrow">A note to our loved ones</div><h2>Your Presence Is Our Present</h2>
+    <p class="copy">We look forward to celebrating with you. May Allah bless this new journey with love, happiness and barakah.</p>
+    <div class="ornament">✦ ❧ ✦</div>
+    <div class="script">For details, please contact</div><h2 style="margin-top:0">03065566923</h2><h2 style="margin-top:0">03217646823</h2><p class="small">With love, The Families</p>
+  </section>
+</main>
+<footer><div class="script">A new chapter begins</div><p>Thank you for being part of our happiness</p><p>31 December 2026 · 1 January 2027 · 3 January 2027</p><div style="color:#d9b66f">✧ ❦ ✧</div></footer>
+<script>
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+// Set your date here, e.g. new Date('2027-03-15T19:00:00')
+const weddingDate=null;
+if(weddingDate){const out=document.getElementById('countdown');function tick(){let n=Math.max(0,weddingDate-new Date()),v=[Math.floor(n/86400000),Math.floor(n/3600000)%24,Math.floor(n/60000)%60,Math.floor(n/1000)%60];out.innerHTML=v.map((x,i)=>`<div><strong>${x}</strong><span>${['Days','Hours','Minutes','Seconds'][i]}</span></div>`).join('')}tick();setInterval(tick,1000)}
+</script>
+</body>
+</html>
